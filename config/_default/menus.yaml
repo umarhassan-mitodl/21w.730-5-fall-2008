@@ -1,0 +1,13 @@
+leftnav:
+- identifier: e5d59fff-6c22-a632-c2cf-463e5724c3c3
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 00bc9858-7f4c-67e3-0711-5df8e184615c
+  name: Readings
+  pageRef: /pages/readings
+  weight: 20
+- identifier: df3ec38e-28ad-ae63-32ac-cad1b2e140cd
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 30
